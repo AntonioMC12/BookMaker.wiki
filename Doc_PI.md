@@ -1,9 +1,5 @@
-# Módulo de Proyecto Integrado
-## Proyecto: TrivialAngular
-### Curso 2020/21
-
-### _Javier Lopera - Curso 2020/21_
-### _Álvaro Leiva - Curso 2020/21_
+# BookMaker
+### Curso 2021/22
 
 ---
 
